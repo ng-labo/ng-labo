@@ -1,16 +1,14 @@
 # Hi 👋, I'm Naoki
 
-### OGAWA
+### Naoki OGAWA
 
-- 🔭 I'm currently working on **Concerning Network Deffence that is not populer.**
+- 🔭 I'm currently working on **Concerning Network System in a not well-known area.**
 
 - 🌱 I'm currently learning **Embedding method in Large Language Models.**
 
 - 💬 Ask me about **I know C language, yes I'm old generation.**
 
 - 📫 How to reach me **nao@balus.xyz**
-
-- ⚡ Fun fact **I think **
 
 - 📝 I regularly write articles on **[https://blog.balus.xyz/](https://blog.balus.xyz/)**
 
